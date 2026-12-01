@@ -9,6 +9,7 @@ export default {
   ios: { icon: './assets/images/icon.png' },
   android: {
     package: 'com.mustafa',
+    versionCode: 2,
     icon: './assets/images/icon.png',
     adaptiveIcon: {
       foregroundImage: './assets/images/icon.png',
